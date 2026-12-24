@@ -9,6 +9,7 @@ import { TIERS } from '../lib/tiers'
 import { ShareButtons } from '../components/ShareButtons'
 import { TikTokFeed } from '../components/TikTokFeed'
 import { trackEvent } from '../lib/track'
+import { X_URL } from '../lib/social'
 import { getMapCounts } from '../server/map'
 import { PLACE_BY_KEY } from '../lib/places'
 
@@ -300,9 +301,12 @@ function Home() {
         <div className="section-title">Watch the Movement</div>
         <p className="tiktok-desc" style={{ margin: '0 0 2rem' }}>Join 75,000+ people watching on TikTok @liberationord3ath.</p>
         <TikTokFeed />
-        <div style={{ textAlign: 'center', marginTop: '2rem' }}>
+        <div className="hero-cta" style={{ marginTop: '2rem' }}>
           <a href={TIKTOK_URL} target="_blank" rel="noreferrer" onClick={() => trackEvent('tiktok_click', 'feed')}>
             <button className="btn-primary">Follow on TikTok ↗</button>
+          </a>
+          <a href={X_URL} target="_blank" rel="noreferrer" onClick={() => trackEvent('x_click', 'feed')}>
+            <button className="btn-outline">Follow on X ↗</button>
           </a>
         </div>
       </section>

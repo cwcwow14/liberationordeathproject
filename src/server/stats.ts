@@ -21,6 +21,7 @@ export type Stats = {
   shares: Row[]
   actions: Row[]
   tiktokClicks: number
+  xClicks: number
   contactSubmits: number
 }
 
@@ -73,6 +74,7 @@ export const getStats = createServerFn({ method: 'GET' })
       patreonClicks: total('patreon_click'),
       emailSignups: total('email_signup'),
       tiktokClicks: total('tiktok_click'),
+      xClicks: total('x_click'),
       contactSubmits: total('contact_submit'),
       mapPinsTotal: pinsTotal,
       daily,

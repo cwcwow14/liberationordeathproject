@@ -7,7 +7,7 @@ import { analyticsEvents } from '../../../db/schema'
 // Cookie-free: stores the path, an optional detail, the referring site's host and
 // a mobile flag. Never IPs, user agents or anything that identifies a person.
 
-const KINDS = new Set(['pageview', 'patreon_click', 'tiktok_click', 'share', 'email_signup', 'contact_submit', 'action_click'])
+const KINDS = new Set(['pageview', 'patreon_click', 'tiktok_click', 'x_click', 'share', 'email_signup', 'contact_submit', 'action_click'])
 const BOT_UA = /bot|crawl|spider|slurp|preview|facebookexternalhit|headless|lighthouse|curl|wget/i
 
 const clip = (v: unknown, n: number) => (typeof v === 'string' && v ? v.slice(0, n) : null)
