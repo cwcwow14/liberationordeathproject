@@ -34,6 +34,7 @@ export const Route = createRootRoute({
       { property: 'og:url', content: 'https://liberationordeath.net/' },
       { property: 'og:site_name', content: 'LOD — Liberation or Death' },
       { name: 'twitter:card', content: 'summary_large_image' },
+      { name: 'twitter:site', content: '@LODisInevitable' },
       { name: 'theme-color', content: '#0a0a0a' },
       { name: 'twitter:title', content: 'LOD — Liberation or Death' },
       {

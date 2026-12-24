@@ -163,6 +163,7 @@ function StatsPage() {
               <Tile value={stats.emailSignups} label="Email signups" />
               <Tile value={stats.mapPinsTotal} label="On the map" note="all time" />
               <Tile value={stats.tiktokClicks} label="TikTok clicks" />
+              <Tile value={stats.xClicks} label="X clicks" />
               <Tile value={stats.contactSubmits} label="Contact messages" />
             </div>
 

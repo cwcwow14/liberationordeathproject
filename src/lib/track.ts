@@ -5,6 +5,7 @@ export type TrackKind =
   | 'pageview'
   | 'patreon_click'
   | 'tiktok_click'
+  | 'x_click'
   | 'share'
   | 'email_signup'
   | 'contact_submit'
